@@ -1,11 +1,11 @@
 
 # Treasury Fiscal Data API Client
 
-[![PyPI version](https://img.shields.io/pypi/v/treasury-fiscal-api.svg)](https://pypi.org/project/treasury-fiscal-api/)
-[![Python](https://img.shields.io/pypi/pyversions/treasury-fiscal-api.svg)](https://pypi.org/project/treasury-fiscal-api/)
+[![PyPI version](https://img.shields.io/pypi/v/fiscaldata-treasury-api.svg)](https://pypi.org/project/fiscaldata-treasury-api/)
+[![Python](https://img.shields.io/pypi/pyversions/fiscaldata-treasury-api.svg)](https://pypi.org/project/fiscaldata-treasury-api/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Tests](https://github.com/user/treasury-fiscal-api/actions/workflows/tests.yml/badge.svg)](https://github.com/user/treasury-fiscal-api/actions)
-[![Coverage](https://img.shields.io/codecov/c/github/user/treasury-fiscal-api)](https://codecov.io/gh/user/treasury-fiscal-api)
+[![Tests](https://github.com/user/fiscaldata-treasury-api/actions/workflows/tests.yml/badge.svg)](https://github.com/user/fiscaldata-treasury-api/actions)
+[![Coverage](https://img.shields.io/codecov/c/github/user/fiscaldata-treasury-api)](https://codecov.io/gh/user/fiscaldata-treasury-api)
 
 A professional Python client for the [U.S. Treasury Fiscal Data API](https://fiscaldata.treasury.gov/). No API key required.
 
@@ -22,13 +22,13 @@ A professional Python client for the [U.S. Treasury Fiscal Data API](https://fis
 ## Installation
 
 ```bash
-pip install treasury-fiscal-api
+pip install fiscaldata-treasury-api
 ```
 
 With pandas support:
 
 ```bash
-pip install "treasury-fiscal-api[pandas]"
+pip install "fiscaldata-treasury-api[pandas]"
 ```
 
 ## Quick Start
@@ -207,8 +207,8 @@ python examples/auction_analysis.py 2024
 ## Development
 
 ```bash
-git clone https://github.com/user/treasury-fiscal-api.git
-cd treasury-fiscal-api
+git clone https://github.com/user/fiscaldata-treasury-api.git
+cd fiscaldata-treasury-api
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 pytest

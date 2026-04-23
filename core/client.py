@@ -32,7 +32,7 @@ from .response import APIResponse
 logger = logging.getLogger(__name__)
 
 _BASE_URL = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service"
-_USER_AGENT = "treasury-fiscal-api/0.1.0 (+https://github.com/user/treasury-fiscal-api)"
+_USER_AGENT = "fiscaldata-treasury-api/0.1.0 (+https://github.com/user/fiscaldata-treasury-api)"
 
 
 class TreasuryClient:
